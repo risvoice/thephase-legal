@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Phase — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #555555;
+    --accent: #0066cc;
+    --border: #e5e5e5;
+    --card: #f7f7f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111214;
+      --fg: #e8e8ea;
+      --muted: #a0a0a8;
+      --accent: #5aa9ff;
+      --border: #2a2b2f;
+      --card: #1a1b1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 2em;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 1.35em;
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.08em;
+    margin-top: 1.5em;
+    margin-bottom: 0.3em;
+  }
+  p, ul, ol { margin: 0.6em 0; }
+  ul, ol { padding-left: 1.4em; }
+  li { margin: 0.25em 0; }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  a:hover { border-bottom-color: var(--accent); }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95em;
+  }
+  .callout {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    border-radius: 4px;
+    margin: 1.2em 0;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9em;
+    text-align: center;
+  }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    main { padding: 20px 16px 48px; }
+    h1 { font-size: 1.6em; }
+    h2 { font-size: 1.2em; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>The Phase</strong> — Lucid Dreaming &amp; Phase State Exploration</p>
+    <p class="meta">Last Updated: April 9, 2026</p>
+    <p class="meta">Effective Date: April 9, 2026</p>
+  </header>
+
+  <section id="introduction">
+    <h2>1. Introduction</h2>
+    <p>Welcome to <strong>The Phase</strong>, an iOS and watchOS application designed to help you explore lucid dreaming and phase states through guided practices, sleep tracking, and dream journaling. Your privacy matters. This Privacy Policy explains, in plain language, what information the app handles, how it is used, and your rights.</p>
+    <p>The Phase is built on a simple principle: <strong>your data stays on your device</strong>. The app does not use advertising networks, third-party analytics, or tracking SDKs. There are no user accounts, no logins, and no cloud synchronization. Nothing you record or measure is transmitted to the developer or to any external server.</p>
+    <p>This policy complies with the Personal Information Protection and Electronic Documents Act (PIPEDA) of Canada and Quebec's Act Respecting the Protection of Personal Information in the Private Sector (Law 25), as the developer is based in Montreal, Quebec, Canada.</p>
+  </section>
+
+  <section id="information-we-collect">
+    <h2>2. Information We Collect</h2>
+    <p>The Phase accesses only the information necessary for its core features. All data is processed and stored locally on your iPhone or Apple Watch. The categories below describe what the app may access when you grant permission:</p>
+    <ul>
+      <li><strong>Health Data (HealthKit):</strong> heart rate readings during sleep; workout sessions written back to Apple Health.</li>
+      <li><strong>Motion Data (CoreMotion):</strong> accelerometer samples used on Apple Watch to detect sleep state and movement during phase attempts.</li>
+      <li><strong>Microphone Audio:</strong> short voice prompts you play during techniques, and voice memos you choose to record in the dream journal.</li>
+      <li><strong>Camera Video (optional):</strong> optional video recordings you may choose to capture during phase attempts.</li>
+      <li><strong>Photo Library:</strong> read/write access used only to save video clips you explicitly export from the app.</li>
+      <li><strong>User-Entered Content:</strong> written dream journal entries, tags, and practice notes you create inside the app.</li>
+    </ul>
+    <p>The Phase does <strong>not</strong> collect your name, email address, phone number, location, contacts, device identifiers for advertising, or browsing history.</p>
+  </section>
+
+  <section id="healthkit">
+    <h2>3. HealthKit Data</h2>
+    <p>The Phase integrates with Apple HealthKit to provide biometric feedback during sleep and phase practices. Your Health data is treated with the highest level of care.</p>
+
+    <h3>3.1 What We Read from HealthKit</h3>
+    <ul>
+      <li><strong>Heart Rate:</strong> used in real time to help detect transitions between sleep stages and to display feedback during phase attempts.</li>
+    </ul>
+
+    <h3>3.2 What We Write to HealthKit</h3>
+    <ul>
+      <li><strong>Workout Sessions:</strong> when you start a phase practice on Apple Watch, the app records a workout session so that heart rate sampling remains accurate and the session appears in your Apple Health history.</li>
+    </ul>
+
+    <h3>3.3 HealthKit Privacy Guarantees</h3>
+    <div class="callout">
+      <ul>
+        <li>HealthKit data is <strong>never</strong> used for advertising or any similar services.</li>
+        <li>HealthKit data is <strong>never</strong> sold, rented, licensed, or otherwise shared with third parties.</li>
+        <li>HealthKit data is <strong>never</strong> stored in iCloud, on any remote server, or transmitted off your device by The Phase.</li>
+        <li>HealthKit data is <strong>never</strong> disclosed to data brokers or marketing platforms.</li>
+        <li>HealthKit access can be revoked at any time from <em>Settings &rarr; Health &rarr; Data Access &amp; Devices &rarr; The Phase</em>.</li>
+      </ul>
+    </div>
+    <p>You control exactly which HealthKit categories the app may read or write when you first grant permission, and you can adjust those permissions at any time in the Health app.</p>
+  </section>
+
+  <section id="how-we-use-data">
+    <h2>4. How We Use Your Data</h2>
+    <p>All data is used solely to provide the features of the app on your device:</p>
+    <ul>
+      <li><strong>Heart rate and motion data</strong> power sleep-stage detection, phase-state timing, and visual feedback during practices.</li>
+      <li><strong>Microphone audio</strong> enables voice prompts and lets you record spoken dream memories that replay inside your journal.</li>
+      <li><strong>Camera and photo library</strong> are used only if you explicitly choose to record or save a video clip.</li>
+      <li><strong>Journal entries and notes</strong> are stored locally so you can review your practice history.</li>
+    </ul>
+    <p>The Phase does not use your data to build profiles, target advertising, train machine-learning models, or for any purpose other than the features you directly interact with.</p>
+  </section>
+
+  <section id="storage-security">
+    <h2>5. Data Storage and Security</h2>
+    <p>All information is stored locally on your device using the following mechanisms:</p>
+    <ul>
+      <li><strong>HealthKit</strong> — managed by Apple's encrypted Health database.</li>
+      <li><strong>SwiftData</strong> — local structured storage for journal entries, settings, and practice history.</li>
+      <li><strong>Local files</strong> — audio recordings and optional video clips stored inside the app's private sandbox.</li>
+    </ul>
+    <p>Your device's built-in protections (passcode, Face ID, Touch ID, and full-disk encryption) secure this data. The Phase does not operate any servers, databases, or backends, so there is no remote location from which your information could be leaked.</p>
+    <p>If you delete the app, all locally stored journal entries, recordings, and video clips created by The Phase are removed. HealthKit data you previously wrote (such as workout sessions) remains under your control in the Apple Health app and can be deleted from there.</p>
+  </section>
+
+  <section id="data-sharing">
+    <h2>6. Data Sharing</h2>
+    <p><strong>None.</strong></p>
+    <p>The Phase does not share, sell, rent, license, trade, or otherwise disclose your information to any third party. There are no analytics providers, advertising networks, crash-reporting services, or marketing platforms embedded in the app. No data is transmitted to the developer.</p>
+  </section>
+
+  <section id="your-rights">
+    <h2>7. Your Rights</h2>
+    <p>Because all data remains on your device, you have direct and complete control over it at all times:</p>
+    <ul>
+      <li><strong>Access:</strong> all information is visible inside the app or via Apple's Health, Photos, and Files apps.</li>
+      <li><strong>Correction &amp; Deletion:</strong> you may edit or delete any journal entry, recording, or video directly in the app. HealthKit entries can be removed via the Apple Health app.</li>
+      <li><strong>Revoke Permissions:</strong> microphone, camera, photos, motion, and HealthKit permissions can be withdrawn at any time in iOS Settings.</li>
+      <li><strong>Full Erasure:</strong> deleting the app removes all local data created by The Phase.</li>
+    </ul>
+    <p>Under PIPEDA and Quebec's Law 25, you also have the right to file a complaint with the Office of the Privacy Commissioner of Canada or the Commission d'accès à l'information du Québec if you believe your privacy rights have been violated.</p>
+  </section>
+
+  <section id="children">
+    <h2>8. Children's Privacy</h2>
+    <p>The Phase is not directed to, intended for, or marketed to children under the age of 13. The app does not knowingly collect any information from children. If you are a parent or guardian and believe a child has used the app in a way that raises concerns, please uninstall the app to remove all local data and contact us using the email below.</p>
+  </section>
+
+  <section id="changes">
+    <h2>9. Changes to This Policy</h2>
+    <p>This Privacy Policy may be updated occasionally to reflect changes in the app, legal requirements, or best practices. When changes are made, the "Last Updated" date at the top of this document will be revised. Material changes will be communicated through the app or its App Store listing. Your continued use of The Phase after an update constitutes acceptance of the revised policy.</p>
+  </section>
+
+  <section id="contact">
+    <h2>10. Contact Us</h2>
+    <p>If you have questions, concerns, or requests regarding this Privacy Policy or your data, please contact:</p>
+    <p>
+      <strong>Roman</strong><br>
+      Developer of The Phase<br>
+      Montreal, Quebec, Canada<br>
+      Email: <a href="mailto:risvoice@gmail.com">risvoice@gmail.com</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 The Phase. All rights reserved.</p>
+  </footer>
+</main>
+</body>
+</html>
