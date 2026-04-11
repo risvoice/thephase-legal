@@ -10,6 +10,7 @@
     --fg: #1a1a1a;
     --muted: #555555;
     --accent: #0066cc;
+    --warning: #d9534f;
     --border: #e5e5e5;
     --card: #f7f7f7;
   }
@@ -19,6 +20,7 @@
       --fg: #e8e8ea;
       --muted: #a0a0a8;
       --accent: #5aa9ff;
+      --warning: #ff6b6b;
       --border: #2a2b2f;
       --card: #1a1b1f;
     }
@@ -81,6 +83,44 @@
     border-radius: 4px;
     margin: 1.2em 0;
   }
+  .callout.warning {
+    border-left-color: var(--warning);
+  }
+  .callout.warning strong.warning-label {
+    color: var(--warning);
+  }
+  sup.cite {
+    font-size: 0.72em;
+    vertical-align: super;
+    line-height: 0;
+  }
+  sup.cite a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: none;
+    padding: 0 1px;
+  }
+  sup.cite a:hover { text-decoration: underline; }
+  ol.references {
+    font-size: 0.88em;
+    line-height: 1.5;
+    color: var(--muted);
+    padding-left: 2.2em;
+  }
+  ol.references li {
+    margin: 0.5em 0;
+    padding-left: 0.2em;
+    text-indent: -0.2em;
+  }
+  ol.references li a {
+    word-break: break-word;
+  }
+  p.refs-note {
+    font-size: 0.85em;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 1em;
+  }
   footer {
     margin-top: 48px;
     padding-top: 20px;
@@ -102,8 +142,8 @@
   <header>
     <h1>Privacy Policy</h1>
     <p class="meta"><strong>The Phase</strong> — Lucid Dreaming &amp; Phase State Exploration</p>
-    <p class="meta">Last Updated: April 9, 2026</p>
-    <p class="meta">Effective Date: April 9, 2026</p>
+    <p class="meta">Last Updated: April 10, 2026</p>
+    <p class="meta">Effective Date: April 10, 2026</p>
   </header>
 
   <section id="introduction">
@@ -178,14 +218,74 @@
     <p>If you delete the app, all locally stored journal entries, recordings, and video clips created by The Phase are removed. HealthKit data you previously wrote (such as workout sessions) remains under your control in the Apple Health app and can be deleted from there.</p>
   </section>
 
+  <section id="responsible-practice">
+    <h2>6. Responsible Practice and Safety Information</h2>
+    <p>Lucid dreaming and phase-state induction techniques — including Wake-Back-To-Bed (WBTB) — intentionally interrupt your natural sleep cycles. Peer-reviewed research has associated deliberate lucid dream induction with sleep disruption, dissociative experiences, increased sleep paralysis frequency, and in some individuals elevated psychological vulnerability<sup class="cite"><a href="#ref1">[1]</a><a href="#ref2">[2]</a><a href="#ref3">[3]</a><a href="#ref4">[4]</a></sup>. The most recent clinical review of the field (2025) notes that while lucid dreaming therapy shows promising results for nightmare reduction and PTSD-related anxiety, it is not universally beneficial and may pose risks for individuals with pre-existing vulnerabilities<sup class="cite"><a href="#ref5">[5]</a></sup>.</p>
+
+    <h3>6.1 Recommended Practice Frequency</h3>
+    <p>No peer-reviewed study has established a specific safe frequency for lucid dream induction<sup class="cite"><a href="#ref6">[6]</a></sup>. As a conservative guideline, we recommend practicing no more than <strong>2–3 nights per week</strong>, with full uninterrupted sleep on the remaining nights. Always prioritize your normal sleep schedule over practice sessions.</p>
+
+    <h3>6.2 Age Restriction</h3>
+    <div class="callout warning">
+      <p><strong class="warning-label">Adults only (18+).</strong> The Phase is intended for adults aged 18 and older. The app carries an Apple App Store rating of 17+. The safety of lucid dreaming practices has not been systematically studied in children or adolescents, and we do not recommend use by minors.</p>
+    </div>
+
+    <h3>6.3 Do Not Use The Phase If You Have</h3>
+    <ul>
+      <li>Psychotic disorders (schizophrenia, schizoaffective disorder)<sup class="cite"><a href="#ref1">[1]</a><a href="#ref7">[7]</a></sup></li>
+      <li>High baseline dissociation or schizotypal traits<sup class="cite"><a href="#ref2">[2]</a><a href="#ref7">[7]</a></sup></li>
+      <li>Bipolar disorder, severe depression, or unmanaged PTSD<sup class="cite"><a href="#ref1">[1]</a><a href="#ref8">[8]</a></sup></li>
+      <li>REM Sleep Behavior Disorder (RBD)</li>
+      <li>Narcolepsy (clinical supervision recommended)<sup class="cite"><a href="#ref9">[9]</a></sup></li>
+      <li>Any untreated sleep disorder</li>
+      <li>Chronic sleep paralysis episodes<sup class="cite"><a href="#ref3">[3]</a><a href="#ref4">[4]</a></sup></li>
+    </ul>
+
+    <h3>6.4 Also Avoid Use If You</h3>
+    <ul>
+      <li>Are sleep-deprived, chronically fatigued, or ill</li>
+      <li>Are under significant stress</li>
+      <li>Need to drive or operate machinery the following day</li>
+      <li>Are pregnant (safety has not been evaluated in research)</li>
+    </ul>
+
+    <h3>6.5 When to Stop Using the App</h3>
+    <p>Stop using The Phase immediately and consult a qualified healthcare professional if you experience:</p>
+    <ul>
+      <li>Persistent sleep problems</li>
+      <li>Heightened anxiety</li>
+      <li>Difficulty distinguishing dreams from reality</li>
+      <li>Any concerning psychological effects</li>
+    </ul>
+
+    <h3>6.6 Important Notice</h3>
+    <div class="callout warning">
+      <p><strong class="warning-label">Not a medical device.</strong> The Phase is an educational and exploratory tool. It is not a medical device, it is not intended to diagnose, treat, cure, or prevent any disease or sleep disorder, and it is not a substitute for healthy sleep habits or professional medical advice.</p>
+    </div>
+
+    <h3>6.7 Scientific References</h3>
+    <ol class="references">
+      <li id="ref1">Soffer-Dudek, N. (2020). "Are Lucid Dreams Good for Us? Are We Asking the Right Question? A Call for Caution in Lucid Dream Research." <em>Frontiers in Neuroscience</em>, 13:1423. <a href="https://doi.org/10.3389/fnins.2019.01423" target="_blank" rel="noopener">https://doi.org/10.3389/fnins.2019.01423</a></li>
+      <li id="ref2">Aviram, L. &amp; Soffer-Dudek, N. (2018). "Lucid Dreaming: Intensity, But Not Frequency, Is Inversely Related to Psychopathology." <em>Frontiers in Psychology</em>, 9:384. <a href="https://doi.org/10.3389/fpsyg.2018.00384" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2018.00384</a></li>
+      <li id="ref3">Denis, D. &amp; Poerio, G.L. (2017). "Terror and bliss? Commonalities and distinctions between sleep paralysis, lucid dreaming, and their associations with waking life experiences." <em>Journal of Sleep Research</em>, 26(1):38–47. <a href="https://doi.org/10.1111/jsr.12441" target="_blank" rel="noopener">https://doi.org/10.1111/jsr.12441</a></li>
+      <li id="ref4">Ableidinger, S. &amp; Holzinger, B. (2023). "Sleep Paralysis and Lucid Dreaming — Between Waking and Dreaming: A Review about Two Extraordinary States." <em>Journal of Clinical Medicine</em>, 12(10):3437. <a href="https://doi.org/10.3390/jcm12103437" target="_blank" rel="noopener">https://doi.org/10.3390/jcm12103437</a></li>
+      <li id="ref5">Tzioridou, S. et al. (2025). "The Clinical Neuroscience of Lucid Dreaming." <em>Neuroscience &amp; Biobehavioral Reviews</em>, 169:106011. <a href="https://doi.org/10.1016/j.neubiorev.2025.106011" target="_blank" rel="noopener">https://doi.org/10.1016/j.neubiorev.2025.106011</a></li>
+      <li id="ref6">Erlacher, D. &amp; Stumbrys, T. (2020). "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study." <em>Frontiers in Psychology</em>, 11:1383. <a href="https://doi.org/10.3389/fpsyg.2020.01383" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2020.01383</a></li>
+      <li id="ref7">Voss, U. et al. (2018). "Insight and Dissociation in Lucid Dreaming and Psychosis." <em>Frontiers in Psychology</em>, 9:2164. <a href="https://doi.org/10.3389/fpsyg.2018.02164" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2018.02164</a></li>
+      <li id="ref8">Holzinger, B. et al. (2020). "Cognitions in Sleep: Lucid Dreaming as an Intervention for Nightmares in Patients With Posttraumatic Stress Disorder." <em>Frontiers in Psychology</em>, 11:1826. <a href="https://doi.org/10.3389/fpsyg.2020.01826" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2020.01826</a></li>
+      <li id="ref9">Rak, M. et al. (2015). "Increased Lucid Dreaming Frequency in Narcolepsy." <em>Sleep</em>, 38(5):787–792. <a href="https://doi.org/10.5665/sleep.4676" target="_blank" rel="noopener">https://doi.org/10.5665/sleep.4676</a></li>
+    </ol>
+    <p class="refs-note">Additional supporting literature: Stumbrys et al. (2012) <em>Consciousness and Cognition</em>; Ouchene et al. (2023) <em>Encéphale</em>; Macêdo et al. (2019) <em>Frontiers in Psychology</em>.</p>
+  </section>
+
   <section id="data-sharing">
-    <h2>6. Data Sharing</h2>
+    <h2>7. Data Sharing</h2>
     <p><strong>None.</strong></p>
     <p>The Phase does not share, sell, rent, license, trade, or otherwise disclose your information to any third party. There are no analytics providers, advertising networks, crash-reporting services, or marketing platforms embedded in the app. No data is transmitted to the developer.</p>
   </section>
 
   <section id="your-rights">
-    <h2>7. Your Rights</h2>
+    <h2>8. Your Rights</h2>
     <p>Because all data remains on your device, you have direct and complete control over it at all times:</p>
     <ul>
       <li><strong>Access:</strong> all information is visible inside the app or via Apple's Health, Photos, and Files apps.</li>
@@ -197,17 +297,17 @@
   </section>
 
   <section id="children">
-    <h2>8. Children's Privacy</h2>
-    <p>The Phase is not directed to, intended for, or marketed to children under the age of 13. The app does not knowingly collect any information from children. If you are a parent or guardian and believe a child has used the app in a way that raises concerns, please uninstall the app to remove all local data and contact us using the email below.</p>
+    <h2>9. Children's Privacy</h2>
+    <p>The Phase is rated <strong>17+</strong> on the Apple App Store and is intended for adults aged <strong>18 and older</strong>. It is not designed for, marketed to, or appropriate for children or adolescents. In compliance with the Children's Online Privacy Protection Act (COPPA), we do not knowingly collect any information from children under the age of 13. If you are a parent or guardian and believe a minor has used the app in a way that raises concerns, please uninstall the app to remove all local data and contact us using the email below.</p>
   </section>
 
   <section id="changes">
-    <h2>9. Changes to This Policy</h2>
+    <h2>10. Changes to This Policy</h2>
     <p>This Privacy Policy may be updated occasionally to reflect changes in the app, legal requirements, or best practices. When changes are made, the "Last Updated" date at the top of this document will be revised. Material changes will be communicated through the app or its App Store listing. Your continued use of The Phase after an update constitutes acceptance of the revised policy.</p>
   </section>
 
   <section id="contact">
-    <h2>10. Contact Us</h2>
+    <h2>11. Contact Us</h2>
     <p>If you have questions, concerns, or requests regarding this Privacy Policy or your data, please contact:</p>
     <p>
       <strong>Roman</strong><br>
